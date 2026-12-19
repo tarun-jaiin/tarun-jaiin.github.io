@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tarun Jain · AI Engineer, Healthcare AI &amp; LLMs · Ahmedabad</title>
+<meta name="description" content="Tarun Jain, AI engineer in Ahmedabad. Builds healthcare-AI and LLM systems end to end, then takes them to customers: 3 patented AI products to market, 26 B2B clients." />
+<meta name="theme-color" content="#f3f1ec" />
+<meta name="author" content="Tarun Jain" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://tarun-jaiin.github.io/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c0b12'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23b8ff3d'/%3E%3Ctext x='29' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='24' fill='white' text-anchor='middle'%3ETJ%3C/text%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tarun-jaiin.github.io/" />
+<meta property="og:site_name" content="Tarun Jain" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:title" content="Tarun Jain · AI engineer who ships" />
+<meta property="og:description" content="From training runs to real customers. Healthcare AI, LLM systems and go-to-market." />
+<meta property="og:image" content="https://tarun-jaiin.github.io/og.jpg" />
+<meta property="og:image:alt" content="Tarun Jain: From training runs to real customers" />
+<meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tarun Jain · AI engineer who ships" />
+<meta name="twitter:description" content="From training runs to real customers. Healthcare AI, LLM systems and go-to-market." />
+<meta name="twitter:image" content="https://tarun-jaiin.github.io/og.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://tarun-jaiin.github.io/#tarun", "name": "Tarun Jain", "url": "https://tarun-jaiin.github.io/", "image": "https://tarun-jaiin.github.io/og.jpg", "jobTitle": "AI Engineer · Healthcare AI & LLMs", "email": "mailto:tarunjain.developer@gmail.com", "description": "AI engineer in Ahmedabad building healthcare-AI and LLM systems end to end and taking them to market. B.Tech AI & Data Science; M.Tech AI & ML from 2027.", "address": {"@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "addressCountry": "IN"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "LJ Institute of Engineering and Technology"}, "knowsAbout": ["Artificial intelligence", "Machine learning", "Healthcare AI", "Large language models", "Retrieval-augmented generation", "Reinforcement learning", "Python", "PyTorch", "XGBoost", "FastAPI", "Go-to-market"], "sameAs": ["https://www.linkedin.com/in/tarun-jain005", "https://github.com/tarun-jaiin"]}, {"@type": "WebSite", "@id": "https://tarun-jaiin.github.io/#site", "url": "https://tarun-jaiin.github.io/", "name": "Tarun Jain", "publisher": {"@id": "https://tarun-jaiin.github.io/#tarun"}}, {"@type": "ProfilePage", "url": "https://tarun-jaiin.github.io/", "name": "Tarun Jain · AI Engineer", "mainEntity": {"@id": "https://tarun-jaiin.github.io/#tarun"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f3f1ec; --ink:#0c0b12; --ink2:#3b3946; --mut:#85828f; --line:rgba(12,11,18,.1); --line2:rgba(12,11,18,.06);
+  --acc:#4b2fff; --acc2:#0096ff; --lime:#b8ff3d; --coral:#ff5a36;
+  --dark:#0d0c14; --dark2:#16151f; --panel:rgba(255,255,255,.56);
+  --grad:linear-gradient(95deg,#4b2fff,#0096ff);
+  --mono:"Geist Mono",ui-monospace,Menlo,monospace; --sans:Geist,Inter,system-ui,sans-serif; --serif:"Instrument Serif",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--acc);color:#fff}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1220px,92vw);margin:0 auto}
+.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.h{font-weight:600;letter-spacing:-.045em;line-height:.95}
+.acc{color:var(--acc)}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(184,255,61,.25),0 0 12px var(--lime);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(184,255,61,0),0 0 12px var(--lime)}}
+
+/* ---------- layers ---------- */
+#gl,#bgc{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
+#grain{position:fixed;inset:-50%;z-index:1;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#grid{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(90% 80% at 50% 40%,#000 20%,transparent 85%);mask-image:radial-gradient(90% 80% at 50% 40%,#000 20%,transparent 85%)}
+main,header,footer{position:relative;z-index:2}
+#bar{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--grad);z-index:40}
+
+/* ---------- loader ---------- */
+#loader{position:fixed;inset:0;z-index:60;background:var(--dark);color:#d9d7e3;display:grid;place-items:center;transition:opacity .6s,visibility .6s}
+#loader.done{opacity:0;visibility:hidden}
+.seen #loader{display:none}
+#loader pre{font:500 13px/1.8 var(--mono);min-width:300px}
+#loader pre b{color:var(--lime);font-weight:500}
+#loader .pb{height:2px;background:rgba(255,255,255,.12);margin-top:14px;overflow:hidden}
+#loader .pb i{display:block;height:100%;width:0;background:var(--lime)}
+
+/* ---------- top nav ---------- */
+header{position:fixed;top:14px;left:0;right:0;z-index:30;pointer-events:none}
+.nav{pointer-events:auto;width:min(1220px,92vw);margin:0 auto;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 12px;border-radius:14px;background:rgba(243,241,236,.62);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 30px -18px rgba(12,11,18,.4)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 14px var(--sans);letter-spacing:-.01em}
+.brand i{width:28px;height:28px;border-radius:8px;background:var(--dark);color:#fff;display:grid;place-items:center;font:600 11px var(--mono);font-style:normal;position:relative}
+.brand i::after{content:"";position:absolute;right:-2px;top:-2px;width:8px;height:8px;border-radius:50%;background:var(--lime);border:2px solid var(--bg)}
+.nav .links{display:flex;gap:2px;margin-left:auto}
+.nav .links a{font-size:13.5px;text-decoration:none;color:var(--ink2);padding:8px 12px;border-radius:9px;transition:background .2s,color .2s}
+.nav .links a:hover,.nav .links a.on{background:rgba(12,11,18,.06);color:var(--ink)}
+.kbtn{display:flex;align-items:center;gap:8px;font:500 12.5px var(--mono);padding:8px 10px 8px 12px;border-radius:9px;border:1px solid var(--line);background:rgba(255,255,255,.6)}
+.kbtn kbd{font:500 11px var(--mono);padding:2px 6px;border-radius:5px;background:var(--dark);color:#fff}
+.nav .cta{font-size:13.5px;font-weight:600;text-decoration:none;color:#fff;background:var(--dark);padding:9px 14px;border-radius:9px}
+.nav .cta:hover{background:var(--acc)}
+
+/* ---------- status bar ---------- */
+#status{position:fixed;left:0;right:0;bottom:0;z-index:30;height:30px;display:flex;align-items:center;gap:18px;padding:0 16px;background:rgba(13,12,20,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#a9a6b6;font:500 11px var(--mono);letter-spacing:.04em}
+#status b{color:#fff;font-weight:500}
+#status .sp{margin-left:auto}
+#status .seg{display:flex;align-items:center;gap:8px}
+#status .live{width:6px;height:6px}
+#status .meter{width:80px;height:3px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+#status .meter i{display:block;height:100%;width:0;background:var(--lime)}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:500;text-decoration:none;padding:12px 18px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.65);transition:transform .25s,background .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(12,11,18,.25)}
+.btn.p{background:var(--dark);color:#fff;border-color:var(--dark)}
+.btn.p:hover{background:var(--acc);border-color:var(--acc)}
+
+/* ---------- section scaffolding ---------- */
+section{position:relative;padding:150px 0}
+.lab{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.lab .n{font:500 11.5px var(--mono);padding:4px 8px;border-radius:6px;background:var(--dark);color:#fff}
+.lab .t{font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.lab .ln{flex:0 0 60px;height:1px;background:var(--line)}
+.h2{font-size:clamp(44px,7vw,104px)}
+.sub{max-width:620px;color:var(--ink2);font-size:17px;margin-top:22px}
+.rv{opacity:0;transform:translateY(30px)}
+.panel{background:var(--panel);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.75);border-radius:18px;box-shadow:0 30px 60px -40px rgba(12,11,18,.45),0 1px 0 rgba(255,255,255,.8) inset}
+
+/* ---------- hero ---------- */
+#hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px}
+.hgrid{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font:500 12px var(--mono);color:var(--ink2);padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid var(--line)}
+.status b{color:var(--ink);font-weight:500}
+h1.h{font-size:clamp(44px,5.7vw,92px);margin-top:24px;min-height:1.9em}
+@media (min-width:981px){h1.h{white-space:nowrap;position:relative;z-index:2}}
+h1 .tk{opacity:0}
+h1 .tk.on{opacity:1;transition:opacity .25s}
+/* safety nets: the intro can never block the page, even if a library fails to load */
+#loader{animation:ldOut .4s 2.4s forwards}
+@keyframes ldOut{to{opacity:0;visibility:hidden}}
+.fb #loader{display:none!important}
+.fb .rv{opacity:1!important;transform:none!important}
+.fb h1 .tk{opacity:1}
+h1 .serif{color:var(--acc)}
+.caret{display:inline-block;width:.08em;height:.82em;background:var(--acc);vertical-align:-.06em;margin-left:.06em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{max-width:540px;color:var(--ink2);font-size:17px;margin-top:22px}
+.ask{margin-top:28px;max-width:560px;padding:10px}
+.askbar{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 12px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.askbar span{font:600 14px var(--mono);color:var(--acc)}
+.askbar input{flex:1;min-width:0;border:0;outline:0;background:none;font:15px var(--sans);color:var(--ink);padding:8px 0}
+.askbar button{font:500 12.5px var(--mono);background:var(--dark);color:#fff;padding:9px 12px;border-radius:9px}
+.askbar button:hover{background:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:0 2px}
+.chips button{font:500 12.5px var(--sans);color:var(--ink2);padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.7);transition:all .2s}
+.chips button:hover{border-color:var(--acc);color:var(--acc)}
+.answer{display:none;margin-top:10px;padding:14px 14px 12px;border-radius:12px;background:var(--dark);color:#e6e4ee;font-size:14.5px;line-height:1.6}
+.answer.on{display:block}
+.answer .q{font:500 11.5px var(--mono);color:#8e8b9c;margin-bottom:6px}
+.answer .q b{color:var(--lime);font-weight:500}
+.answer a{color:var(--lime)}
+.answer .meta{display:flex;gap:14px;margin-top:10px;font:500 10.5px var(--mono);color:#77748a}
+.note{margin-top:8px;padding:0 4px;font:500 10.5px var(--mono);color:var(--mut);letter-spacing:.02em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hud{position:relative;height:min(70vh,620px)}
+.hud .r{position:absolute;font:500 11px var(--mono);color:var(--ink2);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hud .r::before{content:"";width:18px;height:1px;background:currentColor;opacity:.5}
+.hud .r em{font-style:normal;color:var(--acc)}
+.hud .r1{top:4%;right:2%}.hud .r2{top:46%;left:-2%}.hud .r3{bottom:8%;right:8%}.hud .r4{bottom:0;left:10%}
+.scue{position:absolute;left:50%;bottom:48px;translate:-50% 0;font:500 11px var(--mono);color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scue i{width:1px;height:42px;background:linear-gradient(var(--ink),transparent);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- manifesto (attention) ---------- */
+#manifesto .wrap{position:relative}
+#mf{font-size:clamp(30px,4.4vw,64px);line-height:1.12;font-weight:500;letter-spacing:-.035em;max-width:1100px;position:relative;z-index:2}
+#mf .w{display:inline-block;color:rgba(12,11,18,.18);transition:color .3s,background .3s;border-radius:8px;padding:0 .06em;margin:0 -.03em;cursor:default}
+#mf .w.lit{color:var(--ink)}
+#mf .w.key{color:var(--acc)}
+#mf .w.key:not(.lit){color:rgba(75,47,255,.25)}
+#att{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}
+.atnote{margin-top:28px;display:flex;align-items:center;gap:10px}
+
+/* ---------- impact (eval dashboard) ---------- */
+.evals{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:54px}
+.ev{padding:24px;position:relative;overflow:hidden}
+.ev .k{font:500 11px var(--mono);color:var(--mut);letter-spacing:.04em}
+.ev .v{font-size:clamp(64px,7vw,104px);font-weight:600;letter-spacing:-.06em;line-height:1;margin-top:12px}
+.ev .v small{font-size:.32em;letter-spacing:-.02em;color:var(--mut);margin-left:6px;font-weight:500}
+.ev p{color:var(--ink2);margin-top:10px;font-size:15px;max-width:440px}
+.e1{grid-column:span 5}.e2{grid-column:span 7}.e3{grid-column:span 6}.e4{grid-column:span 6}
+.e5{grid-column:span 12;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 24px}
+.spark{display:flex;align-items:flex-end;gap:4px;height:46px;margin-top:18px}
+.spark i{flex:1;background:var(--grad);border-radius:3px 3px 0 0;height:0}
+#cells{display:grid;grid-template-columns:repeat(13,1fr);gap:6px;margin-top:18px;max-width:520px}
+#cells i{aspect-ratio:1;border-radius:5px;background:rgba(12,11,18,.07);transition:background .3s}
+#cells i.on{background:var(--grad)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tags span{font:500 12px var(--mono);padding:5px 9px;border-radius:7px;border:1px solid var(--line);background:rgba(255,255,255,.6);color:var(--ink2)}
+
+/* ---------- work (model cards) ---------- */
+#work{padding-bottom:0}
+#work .pin{height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.whead{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:28px}
+.whead .h2{font-size:clamp(40px,5.4vw,80px)}
+.wmeta{display:flex;align-items:center;gap:14px;font:500 12px var(--mono);color:var(--ink2)}
+.wmeta .tr{width:140px;height:2px;background:var(--line);overflow:hidden}
+.wmeta .tr i{display:block;height:100%;width:0;background:var(--acc)}
+#track{display:flex;gap:22px;padding-left:4vw;width:max-content;will-change:transform}
+.card{width:min(1040px,86vw);display:grid;grid-template-columns:1fr 1.05fr;gap:0;overflow:hidden;min-height:min(62vh,560px)}
+.card .l{padding:30px 30px 26px;display:flex;flex-direction:column}
+.card .mc{display:flex;justify-content:space-between;font:500 11px var(--mono);color:var(--mut)}
+.card .mc b{color:var(--acc);font-weight:500}
+.card h3{font-size:clamp(34px,3.6vw,50px);font-weight:600;letter-spacing:-.045em;line-height:1;margin:14px 0 6px}
+.wip{display:inline-block;vertical-align:middle;margin-left:8px;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:rgba(184,255,61,.22);border:1px solid rgba(110,170,0,.45);color:#3d5a00}
+.card .hook{font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.2;color:var(--acc);margin-bottom:16px}
+.card dl{display:grid;gap:10px}
+.card dt{font:500 10.5px var(--mono);color:var(--acc);letter-spacing:.06em;text-transform:uppercase}
+.card dd{color:var(--ink2);font-size:14.5px;line-height:1.5}
+.card .tags{margin-top:auto;padding-top:16px}
+.card .gh{display:inline-flex;gap:8px;margin-top:14px;font:500 12px var(--mono);text-decoration:none;color:var(--ink)}
+.card .gh:hover{color:var(--acc)}
+.con{background:var(--dark);color:#d9d7e3;display:flex;flex-direction:column;min-height:100%}
+.con .tb{display:flex;align-items:center;gap:7px;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.08);font:500 11px var(--mono);color:#8e8b9c}
+.con .tb i{width:9px;height:9px;border-radius:50%;background:#3a3846}
+.con .tb i:first-child{background:#ff5f57}.con .tb i:nth-child(2){background:#febc2e}.con .tb i:nth-child(3){background:#28c840}
+.con .tb span{margin-left:8px}
+.con .tb em{margin-left:auto;font-style:normal;font-size:10px;padding:2px 7px;border-radius:5px;border:1px solid rgba(255,255,255,.14)}
+.con pre{flex:1;padding:18px 18px 22px;font:500 12.5px/1.75 var(--mono);white-space:pre-wrap;word-break:break-word}
+.con pre .c{color:#77748a}.con pre .g{color:var(--lime)}.con pre .b{color:#7aa7ff}.con pre .o{color:#ffb45e}.con pre .r{color:#ff7a66}.con pre .wt{color:#fff}
+.con pre .cur{display:inline-block;width:7px;height:14px;background:var(--lime);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+
+/* ---------- journey (training run) ---------- */
+.jgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;margin-top:54px;align-items:start}
+.curve{position:sticky;top:110px;padding:22px}
+.curve svg{width:100%;height:auto;display:block;overflow:visible}
+.curve .axis{stroke:var(--line);stroke-width:1}
+.curve #lossp{fill:none;stroke:url(#lgr);stroke-width:3;stroke-linecap:round}
+.curve .ck{fill:#fff;stroke:var(--mut);stroke-width:2;transition:all .3s}
+.curve .ck.on{fill:var(--acc);stroke:var(--acc)}
+.curve .cap{display:flex;justify-content:space-between;margin-top:12px;font:500 11px var(--mono);color:var(--mut)}
+.curve .cap b{color:var(--ink);font-weight:500}
+.ep{padding:26px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:120px 1fr;gap:20px;opacity:.35;transition:opacity .4s}
+.ep.on{opacity:1}
+.ep .e{font:500 11.5px var(--mono);color:var(--acc)}
+.ep .e small{display:block;color:var(--mut);margin-top:4px;font-size:11px}
+.ep h4{font-size:24px;font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.ep .ro{font:500 12px var(--mono);color:var(--ink2);margin-top:6px}
+.ep p{color:var(--ink2);margin-top:8px;font-size:15px}
+
+/* ---------- toolkit (stack.yaml) ---------- */
+.tgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:54px;align-items:stretch}
+.yaml{border-radius:18px;overflow:hidden}
+.yaml pre{font:500 13.5px/1.85 var(--mono);padding:22px 24px 26px}
+.yaml .k{color:#7aa7ff}.yaml .s{color:#e6e4ee}.yaml .c{color:#6f6c80}.yaml .d{color:var(--lime)}
+.flow{padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.pipe{display:flex;flex-direction:column;gap:10px;position:relative}
+.pipe div{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line);font-weight:500;position:relative;z-index:1}
+.pipe div b{font:500 11px var(--mono);color:var(--mut);width:26px}
+.pipe div em{margin-left:auto;font:normal 500 11px var(--mono);color:var(--acc)}
+.pipe::before{content:"";position:absolute;left:27px;top:20px;bottom:20px;width:2px;background:var(--line)}
+.pipe .pk{position:absolute;left:23px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(184,255,61,.3);z-index:2}
+
+/* ---------- contact ---------- */
+#contact{text-align:center;padding:170px 0 190px}
+#contact .h2{font-size:clamp(52px,9vw,140px)}
+.term{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:12px 16px;border-radius:12px;background:var(--dark);color:#d9d7e3;font:500 13.5px var(--mono);max-width:92vw;overflow:hidden;white-space:nowrap}
+.term b{color:var(--lime);font-weight:500}
+.mail{display:inline-flex;align-items:center;gap:14px;margin-top:30px;font-size:clamp(22px,3.2vw,40px);font-weight:500;letter-spacing:-.03em;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.mail:hover{color:var(--acc);border-color:var(--acc)}
+.copy{font:500 11.5px var(--mono);padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.7);vertical-align:middle;margin-left:10px}
+#contact .btns{justify-content:center}
+footer{padding:28px 0 60px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:500 11.5px var(--mono);color:var(--mut)}
+
+/* ---------- command palette ---------- */
+#pal{position:fixed;inset:0;z-index:70;display:none;align-items:flex-start;justify-content:center;padding-top:16vh;background:rgba(12,11,18,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#pal.on{display:flex}
+#pal .box{width:min(620px,92vw);border-radius:16px;background:rgba(250,249,246,.96);border:1px solid rgba(255,255,255,.9);box-shadow:0 40px 100px -30px rgba(12,11,18,.55);overflow:hidden}
+#pal input{width:100%;border:0;outline:0;background:none;padding:18px 20px;font:16px var(--sans);border-bottom:1px solid var(--line)}
+#pal ul{list-style:none;max-height:50vh;overflow:auto;padding:8px}
+#pal li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:14.5px}
+#pal li b{font:500 10.5px var(--mono);color:var(--mut);width:64px;text-transform:uppercase}
+#pal li.sel{background:var(--dark);color:#fff}
+#pal li.sel b{color:var(--lime)}
+#pal .ft{display:flex;gap:16px;padding:10px 18px;border-top:1px solid var(--line);font:500 10.5px var(--mono);color:var(--mut)}
+
+/* ---------- cursor ---------- */
+#cur{position:fixed;left:0;top:0;z-index:80;pointer-events:none;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(12,11,18,.5);border-radius:50%;transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s;mix-blend-mode:multiply}
+#cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(75,47,255,.1);border-color:var(--acc)}
+#cdot{position:fixed;left:0;top:0;z-index:81;pointer-events:none;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--acc)}
+#ctag{position:fixed;left:0;top:0;z-index:81;pointer-events:none;font:500 10px var(--mono);color:var(--ink2);transform:translate(22px,14px);white-space:nowrap}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .nav .links,.kbtn .t{display:none}
+  .hgrid{grid-template-columns:1fr}
+  .hud{display:none}
+  #hero{align-items:flex-start;padding-top:96px}
+  #hero .hl{margin-top:min(36vh,320px)}
+  section{padding:110px 0}
+  .evals{grid-template-columns:1fr}
+  .e1,.e2,.e3,.e4,.e5{grid-column:auto}
+  #cells{grid-template-columns:repeat(9,1fr)}
+  #work{padding-bottom:110px}
+  #work .pin{height:auto;display:block}
+  #track{flex-direction:column;width:auto;padding:0 4vw}
+  .card{width:100%;grid-template-columns:1fr;min-height:0}
+  .whead{flex-direction:column;align-items:flex-start}
+  .wmeta{display:none}
+  .jgrid,.tgrid{grid-template-columns:1fr;gap:30px}
+  .curve{position:relative;top:0}
+  .ep{grid-template-columns:1fr;gap:6px}
+  #status .hm{display:none}
+  .scue{display:none}
+  #cur,#cdot,#ctag{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0s!important;animation-iteration-count:1!important}
+  .rv{opacity:1;transform:none}
+  h1 .tk{opacity:1}
+}
+</style>
+</head>
+<body>
+<script>try{if(sessionStorage.getItem("tjSeen"))document.documentElement.classList.add("seen")}catch(e){}setTimeout(function(){if(!window.__tjReady)document.documentElement.classList.add("fb")},2600)</script>
+<div id="loader" aria-hidden="true"><div><pre id="lg"></pre><div class="pb"><i id="lpb"></i></div></div></div>
+<canvas id="bgc" aria-hidden="true"></canvas><canvas id="gl" aria-hidden="true"></canvas>
+<div id="grid" aria-hidden="true"></div><div id="grain" aria-hidden="true"></div>
+<div id="bar" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div><div id="cdot" aria-hidden="true"></div><div id="ctag" aria-hidden="true"></div>
+
+<header><nav class="nav" aria-label="Main">
+  <a class="brand" href="#hero" aria-label="Back to top"><i>TJ</i>tarun-jain</a>
+  <div class="links"><a href="#impact">Results</a><a href="#work">Builds</a><a href="#journey">Journey</a><a href="#toolkit">Stack</a><a href="brief.html">60-sec</a></div>
+  <button class="kbtn" id="kopen" aria-label="Open command palette"><span class="t">Commands</span><kbd>⌘K</kbd></button>
+  <a class="cta" href="#contact">Let's talk</a>
+</nav></header>
+
+<main>
+<!-- HERO -->
+<section id="hero">
+  <div class="wrap hgrid">
+    <div class="hl">
+      <div class="status"><i class="live"></i>status: <b>available</b> · ai/ml · healthcare ai · founder's office</div>
+      <h1 class="h" id="h1" aria-label="From training runs to real customers."><span class="tk">From</span> <span class="tk">training</span> <span class="tk">runs</span><br /><span class="tk">to</span> <span class="tk serif">real</span> <span class="tk serif">customers.</span><span class="caret" aria-hidden="true"></span></h1>
+      <p class="lead rv">I'm Tarun, an AI engineer in Ahmedabad. I build healthcare-AI and LLM systems end to end, then take them to the people who buy them. B.Tech in AI &amp; Data Science; M.Tech in AI &amp; ML from 2027.</p>
+      <div class="ask panel rv">
+        <form class="askbar" id="askF" autocomplete="off"><span>›</span><input id="askIn" aria-label="Ask about Tarun" placeholder="Ask me anything… try “healthcare AI”" /><button type="submit">Run ↵</button></form>
+        <div class="chips" id="chips">
+          <button data-q="What have you built?">What have you built?</button>
+          <button data-q="Healthcare AI work?">Healthcare AI</button>
+          <button data-q="Business results?">Business results</button>
+          <button data-q="What's your stack?">Your stack</button>
+          <button data-q="Why should we hire you?">Why you?</button>
+        </div>
+        <div class="answer" id="askOut" aria-live="polite"></div>
+        <div class="note">answers come from this portfolio only · runs in your browser · nothing is sent anywhere</div>
+      </div>
+      <div class="btns rv">
+        <a class="btn p" href="#work" data-c="view">See what I built ↓</a>
+        <a class="btn" href="Tarun_Jain_Resume.pdf" download data-c="pdf">Get the résumé</a>
+        <a class="btn" href="brief.html" data-c="open">Short on time? 60 sec</a>
+      </div>
+    </div>
+    <div class="hud" aria-hidden="true">
+      <div class="r r1">latent space · <em>8,000</em> tokens</div>
+      <div class="r r2">cursor = <em>attention</em></div>
+      <div class="r r3">loss <em id="hl">0.0412</em> · step <em id="hs">18,204</em></div>
+      <div class="r r4">23.02° N · 72.57° E</div>
+    </div>
+  </div>
+  <div class="scue" aria-hidden="true"><i></i>scroll</div>
+</section>
+
+<!-- MANIFESTO -->
+<section id="manifesto">
+  <div class="wrap">
+    <div class="lab"><span class="n">01</span><span class="ln"></span><span class="t">The gap</span></div>
+    <svg id="att" aria-hidden="true"></svg>
+    <p id="mf">Most AI never leaves the notebook. The model works, the demo impresses, and then nobody uses it. I close that gap: I build the system, test it against real constraints, and sit across the table from the people it is for.</p>
+    <div class="atnote mono rv"><i class="live"></i>hover a word · see what it pays attention to</div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="wrap">
+    <div class="lab"><span class="n">02</span><span class="ln"></span><span class="t">Results · eval report</span></div>
+    <h2 class="h h2 rv">Proof, <span class="serif acc">not promises.</span></h2>
+    <p class="sub rv">At 10 Fingers Solutions I was the bridge between product and market: GTM engineer and business developer for patented AI products, and the point of contact for the clients who bought them.</p>
+    <div class="evals">
+      <div class="ev panel e1 rv"><div class="k">metric / products_to_market</div><div class="v" data-count="3">0</div><p>Patented, GeM-listed AI products brought to market. I owned the groundwork with the Director: market research, business plans, BRDs and launch plans.</p><div class="spark" id="spark"></div></div>
+      <div class="ev panel e2 rv"><div class="k">metric / b2b_clients_handled</div><div class="v"><span data-count="26">0</span><small>B2B clients</small></div><p>Accounts I managed, from first pitch to after-sales.</p><div id="cells"></div></div>
+      <div class="ev panel e3 rv"><div class="k">metric / industries</div><div class="v" data-count="7">0</div><p>Different buyers, different problems, one product story tuned for each.</p><div class="tags"><span>pharma</span><span>hospitals</span><span>education</span><span>e-commerce</span><span>manufacturing</span><span>IT</span><span>construction</span></div></div>
+      <div class="ev panel e4 rv"><div class="k">metric / markets</div><div class="v" data-count="7">0</div><p>Clients across time zones, currencies and procurement rules.</p><div class="tags"><span>USA</span><span>UK</span><span>GCC</span><span>Australia</span><span>Singapore</span><span>Africa</span><span>pan-India</span></div></div>
+      <div class="ev panel e5 rv"><div><div class="k">log / before that</div><p style="margin-top:6px">ManekTech: my first round of selling technology abroad, to clients in the USA, UK, Australia and GCC, including a USD 17,000 project I helped close.</p></div><a class="btn" href="#journey">Replay the journey →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="pin">
+    <div class="wrap whead">
+      <div><div class="lab"><span class="n">03</span><span class="ln"></span><span class="t">Builds · model cards</span></div>
+      <h2 class="h h2">Real problems, <span class="serif acc">solved in code.</span></h2></div>
+      <div class="wmeta"><span id="wn">01 / 06</span><span class="tr"><i id="wb"></i></span><span>scroll →</span></div>
+    </div>
+    <div id="track">
+      <article class="card panel" data-run="darwin">
+        <div class="l"><div class="mc"><span>model_card <b>01</b></span><span>healthcare ai · rl · simulation</span></div>
+          <h3>Darwin Engine <span class="wip">in progress</span></h3>
+          <p class="hook">When you treat can matter as much as what you treat with.</p>
+          <dl><dt>The problem</dt><dd>The same drug can do better or worse depending on when it is given and when it is paused, and you can't experiment with that on real patients.</dd>
+          <dt>What I'm building</dt><dd>A tumour-treatment simulation, vectorised in NumPy so training stays fast, and a reinforcement-learning agent that learns when to dose and when to pause.</dd>
+          <dt>Keeping it honest</dt><dd>It's a simulation, not a cure: it shows how much treatment timing can matter. I watch the agent's strategy, not just its score, because a badly written reward invites shortcuts like "never give the drug". And it has to beat a simple rule, "pause when the tumour halves". If the rule does as well, I'll say so.</dd></dl>
+          <div class="tags"><span>Python</span><span>NumPy</span><span>Reinforcement learning</span><span>Simulation</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Follow the build ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>darwin-engine — compare</span><em>illustration</em></div><pre></pre></div>
+      </article>
+      <article class="card panel" data-run="onco">
+        <div class="l"><div class="mc"><span>model_card <b>02</b></span><span>healthcare-ai · llms</span></div>
+          <h3>OncoExtract</h3>
+          <p class="hook">Pathology prose in, clean data out.</p>
+          <dl><dt>The problem</dt><dd>Cancer reports are written as free text, so answering a simple question means reading hundreds of them.</dd>
+          <dt>What I built</dt><dd>An LLM pipeline that extracts diagnosis, grade and BI-RADS, then forces every answer through a strict Pydantic schema.</dd>
+          <dt>Why it matters</dt><dd>Structured, queryable records; anything uncertain goes to a human. Evaluated field by field on synthetic reports only, never real patient data.</dd></dl>
+          <div class="tags"><span>LLM APIs</span><span>Pydantic</span><span>Streamlit</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Read the code ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>oncoextract — run</span><em>synthetic report</em></div><pre></pre></div>
+      </article>
+      <article class="card panel" data-run="brew">
+        <div class="l"><div class="mc"><span>model_card <b>03</b></span><span>llms · rag</span></div>
+          <h3>Brew Buddy</h3>
+          <p class="hook">A support bot that knows when not to call the LLM.</p>
+          <dl><dt>The problem</dt><dd>Sending every customer question to an LLM burns money and adds seconds to each reply.</dd>
+          <dt>What I built</dt><dd>A three-tier router: rules for easy questions, a semantic cache for repeats, and hybrid RAG + LLM only for the hard ones. Speaks English and Hinglish.</dd>
+          <dt>Why it matters</dt><dd>Fewer LLM calls, measured on tokens, cost and p95 latency against a naïve baseline.</dd></dl>
+          <div class="tags"><span>Python</span><span>FastAPI</span><span>BM25 + embeddings</span><span>PyTest</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Read the code ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>brew-buddy — router log</span><em>illustration</em></div><pre></pre></div>
+      </article>
+      <article class="card panel" data-run="menu">
+        <div class="l"><div class="mc"><span>model_card <b>04</b></span><span>full-stack · saas</span></div>
+          <h3>QR Digital Menu</h3>
+          <p class="hook">Many restaurants, one codebase, menus that stay live.</p>
+          <dl><dt>The problem</dt><dd>Printed menus go stale, and diners will not sign up just to see what is available.</dd>
+          <dt>What I built</dt><dd>A multi-tenant TypeScript/Node API with JWT and role-based access, every restaurant's data walled off, behind a mobile-first React menu opened by QR.</dd>
+          <dt>Why it matters</dt><dd>Live availability and dietary filters, covered by 26 unit, integration and end-to-end tests.</dd></dl>
+          <div class="tags"><span>TypeScript</span><span>React</span><span>Node.js</span><span>MongoDB</span><span>Jest</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Read the code ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>qr-menu — npm test</span><em>illustration</em></div><pre></pre></div>
+      </article>
+      <article class="card panel" data-run="civic">
+        <div class="l"><div class="mc"><span>model_card <b>05</b></span><span>ml · nlp</span></div>
+          <h3>CivicLens AI</h3>
+          <p class="hook">Triage for city complaints, so urgent ones go first.</p>
+          <dl><dt>The problem</dt><dd>When complaints arrive unsorted, a sewage overflow waits in the same queue as a broken bench.</dd>
+          <dt>What I built</dt><dd>Django REST APIs to file complaints, a TF-IDF + logistic-regression classifier to route them, and text-similarity checks to catch duplicates.</dd>
+          <dt>Why it matters</dt><dd>Each complaint reaches the right team, duplicates merge, and urgent cases rise to the top.</dd></dl>
+          <div class="tags"><span>Django</span><span>MySQL</span><span>scikit-learn</span><span>NLP</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Read the code ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>civiclens — triage</span><em>illustration</em></div><pre></pre></div>
+      </article>
+      <article class="card panel" data-run="shop">
+        <div class="l"><div class="mc"><span>model_card <b>06</b></span><span>ml · data</span></div>
+          <h3>Shopper Intent</h3>
+          <p class="hook">Who is about to buy, and why.</p>
+          <dl><dt>The problem</dt><dd>Most online visitors leave without buying, and stores cannot tell who was close.</dd>
+          <dt>What I built</dt><dd>Clustered 12,330 sessions from the public UCI Online Shoppers dataset into 4 personas, then trained XGBoost (with SMOTE for class imbalance) to predict purchases.</dd>
+          <dt>Why it matters</dt><dd>A Streamlit dashboard where every prediction comes with its SHAP explanation, readable by a marketer.</dd></dl>
+          <div class="tags"><span>XGBoost</span><span>SHAP</span><span>K-Means</span><span>Streamlit</span></div>
+          <a class="gh" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="code">Read the code ↗</a></div>
+        <div class="con"><div class="tb"><i></i><i></i><i></i><span>shopper-intent — explain</span><em>illustration</em></div><pre></pre></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="lab"><span class="n">04</span><span class="ln"></span><span class="t">Journey · training log</span></div>
+    <h2 class="h h2 rv">Every epoch <span class="serif acc">taught me something.</span></h2>
+    <div class="jgrid">
+      <div class="curve panel">
+        <svg viewBox="0 0 400 260" aria-hidden="true">
+          <defs><linearGradient id="lgr" x1="0" x2="1"><stop offset="0" stop-color="#0096ff"/><stop offset="1" stop-color="#4b2fff"/></linearGradient></defs>
+          <line class="axis" x1="20" y1="230" x2="390" y2="230"/><line class="axis" x1="20" y1="10" x2="20" y2="230"/>
+          <path id="lossp" d="M20 30 C 60 40, 70 120, 100 125 S 150 150, 170 160 S 220 182, 240 186 S 290 200, 310 204 S 360 210, 385 212"/>
+          <g id="cks"></g>
+        </svg>
+        <div class="cap"><span>mistakes ↓ · experience →</span><span>checkpoint <b id="ckn">1</b> / 6</span></div>
+      </div>
+      <div class="eps">
+        <div class="ep"><div class="e">epoch 01<small>B.Tech</small></div><div><h4>LJ Institute of Engineering</h4><div class="ro">AI &amp; Data Science · CGPA 8.0/10</div><p>The foundation: statistics, machine learning, and a habit of building things that actually run.</p></div></div>
+        <div class="ep"><div class="e">epoch 02<small>Hackathons</small></div><div><h4>LJ Innovation Village · DAIICT · Nirma</h4><div class="ro">Prototypes against the clock</div><p>Where I learned to scope fast, split the work and demo something real before the clock ran out.</p></div></div>
+        <div class="ep"><div class="e">epoch 03<small>Certified</small></div><div><h4>IBM · UPenn · Microsoft · BITS</h4><div class="ro">Generative AI · data for ML · DSA · backend · operating systems</div><p>Closing the gap between a trained model and a system that survives production.</p></div></div>
+        <div class="ep"><div class="e">epoch 04<small>Mar – Aug 2026</small></div><div><h4>ManekTech</h4><div class="ro">Junior Business Development</div><p>My first time selling technology abroad: clients in the USA, UK, Australia and GCC, and part of the team that closed a USD 17,000 project.</p></div></div>
+        <div class="ep"><div class="e">epoch 05<small>Aug – Dec 2026</small></div><div><h4>10 Fingers Solutions</h4><div class="ro">GTM Engineer / Business Developer</div><p>Brought 3 patented, GeM-listed AI products to market and managed 26 B2B clients in pharma, hospitals, education, e-commerce, manufacturing, IT and construction, from the USA and UK to the GCC, Australia, Singapore and across India.</p></div></div>
+        <div class="ep"><div class="e">epoch 06<small>2027 →</small></div><div><h4>M.Tech · AI &amp; ML</h4><div class="ro">The next epoch</div><p>Next: going deeper into AI research while building what comes next, ideally with your team.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section id="toolkit">
+  <div class="wrap">
+    <div class="lab"><span class="n">05</span><span class="ln"></span><span class="t">Stack · requirements</span></div>
+    <h2 class="h h2 rv">One person, <span class="serif acc">the whole pipeline.</span></h2>
+    <div class="tgrid">
+      <div class="yaml con rv"><div class="tb"><i></i><i></i><i></i><span>~/tarun $ cat stack.yaml</span></div>
+<pre><span class="c"># build the intelligence</span>
+<span class="k">ai_ml</span>:
+  - <span class="s">python, pytorch, xgboost, scikit-learn</span>
+  - <span class="s">llms, rag, embeddings</span>
+  - <span class="s">shap, reinforcement learning</span>
+<span class="c"># make it production-ready</span>
+<span class="k">engineering</span>:
+  - <span class="s">fastapi, django, node.js, typescript, react</span>
+  - <span class="s">sql, mongodb, docker, mlflow</span>
+  - <span class="s">github actions, pytest, pydantic, streamlit</span>
+<span class="c"># get it into customers' hands</span>
+<span class="k">product_market</span>:
+  - <span class="s">go-to-market, market research, brd / frd</span>
+  - <span class="s">business plans, client presentations, b2b sales</span>
+<span class="d">✓ all dependencies resolved · ready to deploy</span></pre></div>
+      <div class="flow panel rv">
+        <div class="mono">how a project moves · idea to invoice</div>
+        <div class="pipe" id="pipe"><span class="pk"></span>
+          <div><b>01</b>Data<em>collect · clean</em></div>
+          <div><b>02</b>Model<em>train · evaluate</em></div>
+          <div><b>03</b>API<em>serve · test</em></div>
+          <div><b>04</b>Product<em>ship · iterate</em></div>
+          <div><b>05</b>Customer<em>sell · support</em></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="lab" style="justify-content:center"><span class="n">06</span><span class="t">Next step</span></div>
+    <h2 class="h h2 rv">Got a problem <span class="serif acc">worth building for?</span></h2>
+    <p class="sub rv" style="margin-inline:auto">I'm looking for AI/ML, healthcare-AI and founder's-office roles, internships, and projects that deserve to ship. Based in Ahmedabad, India. Replies are quick.</p>
+    <div class="term rv" aria-hidden="true"><b>›</b><span id="tty"></span><span class="caret" style="height:14px;width:7px;background:var(--lime)"></span></div><br />
+    <a class="mail rv" href="mailto:tarunjain.developer@gmail.com" data-c="mail">tarunjain.developer@gmail.com</a><button class="copy" id="copy">copy</button>
+    <div class="btns rv">
+      <a class="btn p" href="https://www.linkedin.com/in/tarun-jain005" target="_blank" rel="noopener" data-c="open">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/tarun-jaiin" target="_blank" rel="noopener" data-c="open">GitHub ↗</a>
+      <a class="btn" href="Tarun_Jain_Resume.pdf" download data-c="pdf">Download résumé</a>
+      <a class="btn" href="brief.html" data-c="open">60-second version</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Tarun Jain · built and shipped from Ahmedabad</span><span>hand-written WebGL · Three.js · GSAP · zero trackers</span></div></footer>
+
+<div id="status" aria-hidden="true">
+  <span class="seg"><i class="live"></i><b>tarun-jain</b></span>
+  <span class="seg hm">§ <b id="ssec">00 · hero</b></span>
+  <span class="seg hm">scroll <span class="meter"><i id="smet"></i></span></span>
+  <span class="seg sp hm">particles <b id="spart">8,000</b></span>
+  <span class="seg hm">fps <b id="sfps">60</b></span>
+  <span class="seg">⌘K commands</span>
+</div>
+
+<div id="pal" role="dialog" aria-modal="true" aria-label="Command palette"><div class="box">
+  <input id="palIn" placeholder="Type a command or search…" aria-label="Command" />
+  <ul id="palL"></ul>
+  <div class="ft"><span>↑↓ navigate</span><span>↵ run</span><span>esc close</span></div>
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script>
+/* ================= page: motion, streaming text, ask box, palette ================= */
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, fine = matchMedia("(pointer:fine)").matches;
+gsap.registerPlugin(ScrollTrigger);
+window.__tjReady = 1;
+let lenis = null;
+if (!reduce && window.Lenis) { lenis = new Lenis({ lerp: 0.085, smoothWheel: true }); lenis.on("scroll", ScrollTrigger.update); gsap.ticker.add((t) => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
+window.lenis = lenis;
+const goTo = (sel) => { const t = $(sel); if (!t) return; lenis ? lenis.scrollTo(t, { duration: 1.4 }) : t.scrollIntoView(); };
+$$('a[href^="#"]').forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); goTo(a.getAttribute("href")); }));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// ---- loader: a tiny training log ----
+(async () => {
+  const L = $("#loader"), pre = $("#lg"), pb = $("#lpb");
+  const lines = ["$ python train.py --model tarun-jain", "loading weights ............ ok", "epoch 10/10  loss 0.041  val_acc 0.906", "<b>✓ model ready · serving on :443</b>"];
+  const seen = document.documentElement.classList.contains("seen");
+  try { sessionStorage.setItem("tjSeen", "1"); } catch (e) {}
+  if (reduce || seen) { L.classList.add("done"); heroIn(); return; }
+  for (let i = 0; i < lines.length; i++) { pre.innerHTML += (i ? "\n" : "") + lines[i]; pb.style.width = ((i + 1) / lines.length) * 100 + "%"; await sleep(170); }
+  await sleep(120); L.classList.add("done"); heroIn();
+})();
+
+// ---- hero headline streams in like a model reply ----
+async function heroIn() {
+  const tks = $$("#h1 .tk");
+  if (reduce) { tks.forEach((t) => t.classList.add("on")); } else for (const t of tks) { t.classList.add("on"); await sleep(70 + Math.random() * 70); }
+  gsap.to("#hero .rv", { opacity: 1, y: 0, duration: 0.9, ease: "power3.out", stagger: 0.09 });
+}
+
+// ---- reveals + decode labels ----
+$$(".rv").forEach((el) => { if (el.closest("#hero")) return; gsap.to(el, { opacity: 1, y: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: el, start: "top 88%" } }); });
+const GL = "▚▞▖▗▘▙▟01<>/#*";
+function decode(el) { const final = el.textContent; let f = 0; const n = final.length; const id = setInterval(() => { f++; el.textContent = final.split("").map((ch, i) => (i < f / 1.6 || ch === " " ? ch : GL[(Math.random() * GL.length) | 0])).join(""); if (f / 1.6 >= n) { clearInterval(id); el.textContent = final; } }, 28); }
+$$(".lab .t").forEach((el) => ScrollTrigger.create({ trigger: el, start: "top 90%", once: true, onEnter: () => !reduce && decode(el) }));
+
+// ---- ask box: answers stream token by token, built only from facts on this page ----
+const KB = [
+  { k: ["built", "build", "ship", "project", "portfolio", "made"], a: "Six systems, each solving a real problem. <b>Darwin Engine</b> (in progress) simulates tumour treatment and trains an RL agent to learn when to dose and when to pause. <b>OncoExtract</b> turns pathology prose into schema-checked data. <b>Brew Buddy</b> answers support questions without calling the LLM unless it must. <b>QR Digital Menu</b> keeps many restaurants' menus live from one codebase. <b>CivicLens AI</b> triages city complaints. <b>Shopper Intent</b> predicts who will buy, and explains why with SHAP.", go: "#work", gl: "open the model cards" },
+  { k: ["health", "medical", "darwin", "onco", "cancer", "tumour", "tumor", "hospital", "clinical", "reinforcement", "simulation"], a: "Two healthcare builds. <b>Darwin Engine</b> (in progress): a tumour-treatment simulation in vectorised NumPy where an RL agent learns when to dose and when to pause. It's a simulation, not a cure; it shows how much treatment timing can matter, and it has to beat a simple rule, reported honestly even if the rule wins. <b>OncoExtract</b>: an LLM that pulls diagnosis, grade and BI-RADS out of free-text reports, with every answer forced through a Pydantic schema and anything uncertain sent to a human. Tested on synthetic reports only.", go: "#work", gl: "see both" },
+  { k: ["business", "result", "impact", "client", "sales", "gtm", "market", "revenue", "10 fingers", "patent"], a: "At 10 Fingers Solutions (Aug–Dec 2026) I was the bridge between product and market: <b>3 patented, GeM-listed AI products</b> brought to market and <b>26 B2B clients</b> managed across 7 industries and 7 markets. Before that, at ManekTech, I was part of the team that closed a <b>USD 17,000</b> project.", go: "#impact", gl: "see the eval report" },
+  { k: ["stack", "tech", "skill", "tool", "python", "language", "framework"], a: "To build the intelligence: Python, PyTorch, XGBoost, scikit-learn, LLMs, RAG, embeddings, SHAP, reinforcement learning, NumPy simulation. To make it production-ready: FastAPI, Django, Node.js, TypeScript, React, SQL, MongoDB, Docker, MLflow, GitHub Actions, PyTest. To get it to customers: go-to-market, research, BRDs, business plans, B2B sales.", go: "#toolkit", gl: "open requirements" },
+  { k: ["educat", "study", "degree", "college", "mtech", "m.tech", "btech", "cgpa", "certif"], a: "B.Tech in AI &amp; Data Science at LJ Institute of Engineering (CGPA 8.0/10), certifications from IBM, UPenn, Microsoft and BITS, hackathons at LJ Innovation Village, DAIICT and Nirma, and an M.Tech in AI &amp; ML from 2027.", go: "#journey", gl: "replay the journey" },
+  { k: ["hire", "why", "different", "strength", "best", "fit"], a: "Because most AI never leaves the notebook, and I close that gap. I can build the system, test it against real constraints, and then sit across the table from the client who will use it. Six working builds on one side; 3 products to market and 26 B2B clients on the other.", go: "#contact", gl: "start a conversation" },
+  { k: ["contact", "email", "mail", "reach", "linkedin", "github", "phone"], a: "Write to <b>tarunjain.developer@gmail.com</b>, or find me on LinkedIn and GitHub. I'm looking for AI/ML, healthcare-AI and founder's-office roles, internships and projects that deserve to ship.", go: "#contact", gl: "contact" },
+];
+const FALLBACK = { a: "That one's outside what this page knows. Ask me about <b>what I've built</b>, <b>healthcare AI</b>, <b>business results</b>, <b>my stack</b>, <b>education</b> or <b>how to reach me</b>.", go: null };
+let asking = 0;
+async function ask(q) {
+  q = (q || "").trim(); if (!q) return;
+  const my = ++asking, low = q.toLowerCase();
+  let best = FALLBACK, score = 0;
+  KB.forEach((e) => { const s = e.k.filter((k) => low.includes(k)).length; if (s > score) { score = s; best = e; } });
+  const out = $("#askOut"); out.classList.add("on");
+  const esc = q.replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" })[c]);
+  out.innerHTML = `<div class="q"><b>›</b> ${esc}</div><div class="a"></div><div class="meta"></div>`;
+  const A = $(".a", out), parts = best.a.split(/(<[^>]+>|\s+)/).filter(Boolean), t0 = performance.now();
+  let html = "", n = 0;
+  for (const p of parts) { if (my !== asking) return; html += p; if (!p.startsWith("<")) { n++; A.innerHTML = html + '<span class="caret" style="height:13px;width:7px;background:var(--lime)"></span>'; if (!reduce && /\S/.test(p)) await sleep(16 + Math.random() * 22); } }
+  A.innerHTML = html + (best.go ? ` <a href="${best.go}" data-go>→ ${best.gl}</a>` : "");
+  const lk = $("[data-go]", A); if (lk) lk.addEventListener("click", (e) => { e.preventDefault(); goTo(best.go); });
+  $(".meta", out).innerHTML = `<span>${n} tokens</span><span>${Math.round(performance.now() - t0)} ms</span><span>source: this page</span>`;
+}
+$("#askF").addEventListener("submit", (e) => { e.preventDefault(); ask($("#askIn").value); $("#askIn").value = ""; });
+$$("#chips button").forEach((b) => b.addEventListener("click", () => ask(b.dataset.q)));
+
+// ---- manifesto: words light up on scroll; hover draws attention to the key words ----
+(() => {
+  const p = $("#mf"); const words = p.textContent.split(" ");
+  p.innerHTML = words.map((w) => `<span class="w">${w}</span>`).join(" ");
+  const ws = $$(".w", p), keys = ["notebook.", "nobody", "gap:", "build", "test", "table"];
+  ws.forEach((w) => { if (keys.includes(w.textContent)) w.classList.add("key"); });
+  ScrollTrigger.create({ trigger: p, start: "top 80%", end: "bottom 50%", scrub: true, onUpdate: (s) => { const k = Math.round(s.progress * ws.length); ws.forEach((w, i) => w.classList.toggle("lit", i < k)); } });
+  const svg = $("#att"), wrap = p.parentElement;
+  const draw = (src) => {
+    svg.innerHTML = ""; if (!src) { ws.forEach((w) => (w.style.background = "")); return; }
+    const R = wrap.getBoundingClientRect(), a = src.getBoundingClientRect(), ax = a.left + a.width / 2 - R.left, ay = a.top - R.top + 4;
+    const kws = ws.filter((w) => w.classList.contains("key") && w !== src);
+    const wts = kws.map((w, i) => 0.35 + 0.65 * Math.abs(Math.sin((src.textContent.length + 1) * (i + 3)))); const sum = wts.reduce((x, y) => x + y, 0);
+    ws.forEach((w) => (w.style.background = "")); src.style.background = "rgba(184,255,61,.55)";
+    kws.forEach((w, i) => { const b = w.getBoundingClientRect(), bx = b.left + b.width / 2 - R.left, by = b.top - R.top + 4, wt = wts[i] / sum;
+      const path = document.createElementNS("http://www.w3.org/2000/svg", "path"), mx = (ax + bx) / 2, my = Math.min(ay, by) - 40 - Math.abs(ax - bx) * 0.12;
+      path.setAttribute("d", `M${ax} ${ay} Q ${mx} ${my} ${bx} ${by}`); path.setAttribute("fill", "none"); path.setAttribute("stroke", "#4b2fff"); path.setAttribute("stroke-width", (1 + wt * 7).toFixed(1)); path.setAttribute("stroke-linecap", "round"); path.setAttribute("opacity", (0.25 + wt * 2).toFixed(2));
+      const len = 900; path.setAttribute("stroke-dasharray", len); path.setAttribute("stroke-dashoffset", len); svg.appendChild(path); gsap.to(path, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" });
+      w.style.background = `rgba(75,47,255,${(wt * 0.6).toFixed(2)})`;
+      const t = document.createElementNS("http://www.w3.org/2000/svg", "text"); t.setAttribute("x", bx); t.setAttribute("y", by - 8); t.setAttribute("text-anchor", "middle"); t.setAttribute("font-family", "Geist Mono, monospace"); t.setAttribute("font-size", "11"); t.setAttribute("fill", "#4b2fff"); t.textContent = wt.toFixed(2); svg.appendChild(t); });
+  };
+  ws.forEach((w) => { w.addEventListener("mouseenter", () => draw(w)); w.addEventListener("click", () => draw(w)); });
+  p.addEventListener("mouseleave", () => draw(null));
+})();
+
+// ---- impact: counters, spark bars, client cells ----
+(() => {
+  const sp = $("#spark"); [3, 5, 4, 7, 6, 9, 8, 11, 10, 13, 12, 15].forEach((h) => { const i = document.createElement("i"); i.dataset.h = h; sp.append(i); });
+  const cells = $("#cells"); for (let i = 0; i < 26; i++) cells.append(document.createElement("i"));
+  $$("[data-count]").forEach((el) => { const n = +el.dataset.count; ScrollTrigger.create({ trigger: el, start: "top 85%", once: true, onEnter: () => gsap.to({ v: 0 }, { v: n, duration: 1.6, ease: "power2.out", onUpdate() { el.textContent = Math.round(this.targets()[0].v); } }) }); });
+  ScrollTrigger.create({ trigger: sp, start: "top 90%", once: true, onEnter: () => gsap.to("#spark i", { height: (i, el) => el.dataset.h / 15 * 100 + "%", duration: 0.9, ease: "power3.out", stagger: 0.04 }) });
+  ScrollTrigger.create({ trigger: cells, start: "top 88%", once: true, onEnter: () => $$("#cells i").forEach((c, i) => setTimeout(() => c.classList.add("on"), i * 45)) });
+})();
+
+// ---- work: model-card consoles stream their output once ----
+const RUNS = {
+  darwin: `<span class="c">$</span> <span class="wt">darwin-engine compare --policies rl,rule</span>\n<span class="c">tumour simulation · vectorised numpy · many runs in parallel</span>\n\n<span class="b">rl agent    </span> dose ▮▮▯▯▮▮▯▯▮▯  <span class="c">learned</span>\n<span class="b">simple rule </span> dose ▮▮▮▯▯▯▮▮▮▯  <span class="c">pause when tumour halves</span>\n\n<span class="o">! reward check · "never treat" shortcut flagged</span>\n<span class="g">✓</span> strategies inspected by eye, not just by score\n<span class="g">✓</span> baseline reported side by side, win or lose\n\n<span class="r">⚠ simulation only · not a treatment · not medical advice</span>`,
+  onco: `<span class="c">$</span> <span class="wt">oncoextract run report.txt</span>\n<span class="c">"core biopsy, left breast… invasive ductal\n carcinoma, 1.8 cm… histologic grade 2…\n BI-RADS 4, suspicious."</span>\n\n{\n  <span class="b">"diagnosis"</span>: <span class="o">"Invasive ductal carcinoma"</span>,\n  <span class="b">"grade"</span>: <span class="o">2</span>,\n  <span class="b">"birads"</span>: <span class="o">4</span>\n}\n<span class="g">✓ schema valid (pydantic)</span>\n<span class="c">→ incomplete records go to human review</span>`,
+  brew: `<span class="c">›</span> <span class="wt">where is my order #2048?</span>\n  <span class="g">⚡ rules</span> · no llm · out for delivery, ~20 min\n\n<span class="c">›</span> <span class="wt">kya aap oat milk use karte ho?</span>\n  <span class="b">◆ rag + llm</span> · hinglish · haan! oat milk works in every latte\n\n<span class="c">›</span> <span class="wt">where's my order #2048?</span>\n  <span class="o">♻ semantic cache</span> · no llm · still on its way, ~15 min\n\n<span class="g">✓ fewer llm calls</span>\n<span class="c">benchmarked: tokens · cost · p95 latency</span>`,
+  menu: `<span class="c">$</span> <span class="wt">npm test</span>\n\n<span class="g">PASS</span> auth · jwt\n<span class="g">PASS</span> access · role-based\n<span class="g">PASS</span> tenants · data isolation\n<span class="g">PASS</span> menu · live availability\n<span class="g">PASS</span> menu · dietary filters\n<span class="c">… unit + integration + end-to-end</span>\n\n<span class="wt">Tests:</span> <span class="g">26 passed</span>, 26 total`,
+  civic: `<span class="c">$</span> <span class="wt">civiclens triage --stream</span>\n<span class="c">tf-idf + logistic regression · text-similarity dedupe</span>\n\n<span class="o">"sewage overflow outside a school"</span>\n  → water · <span class="r">URGENT ↑</span>\n<span class="o">"pothole on SG Highway"</span>\n  → roads · <span class="b">duplicate merged ×2</span>\n<span class="o">"bins not collected, 3 days"</span>\n  → garbage\n<span class="o">"streetlight out, 4th cross"</span>\n  → roads\n\n<span class="g">✓ every complaint in the right queue</span>`,
+  shop: `<span class="c">$</span> <span class="wt">shopper-intent explain session</span>\n<span class="c">UCI Online Shoppers · 12,330 sessions</span>\n<span class="c">k-means → 4 personas · xgboost + smote</span>\n\npersona      <span class="wt">focused buyer</span>\nP(purchase)  <span class="g">0.78</span>\n\n<span class="wt">why · shap</span>\n<span class="g">+</span> page value          <span class="g">█████████</span>\n<span class="g">+</span> product page time   <span class="g">█████</span>\n<span class="g">+</span> month = november    <span class="g">███</span>\n<span class="r">−</span> exit rate           <span class="r">████</span>\n<span class="r">−</span> bounce rate         <span class="r">██</span>`,
+};
+async function runCon(card) {
+  if (card.dataset.done) return; card.dataset.done = 1;
+  const pre = $(".con pre", card), src = RUNS[card.dataset.run], parts = src.split(/(<[^>]+>|\n)/).filter((x) => x !== "");
+  if (reduce) { pre.innerHTML = src; return; }
+  let html = "";
+  for (const p of parts) { if (p.startsWith("<")) { html += p; continue; } if (p === "\n") { html += "\n"; await sleep(55); continue; }
+    for (let i = 0; i < p.length; i += 3) { pre.innerHTML = html + p.slice(0, i + 3) + '<span class="cur"></span>'; await sleep(7); } html += p; }
+  pre.innerHTML = html + '<span class="cur"></span>';
+}
+ScrollTrigger.matchMedia({
+  "(min-width: 981px)": () => {
+    const track = $("#track"), dist = () => track.scrollWidth - innerWidth + innerWidth * 0.04;
+    const tw = gsap.to(track, { x: () => -dist(), ease: "none", scrollTrigger: { trigger: "#work .pin", start: "top top", end: () => "+=" + dist(), pin: true, scrub: reduce ? true : 0.8, invalidateOnRefresh: true, anticipatePin: 1,
+      onUpdate: (s) => { $("#wb").style.width = s.progress * 100 + "%"; $("#wn").textContent = String(Math.min(6, 1 + Math.floor(s.progress * 6))).padStart(2, "0") + " / 06"; } } });
+    $$(".card").forEach((c, i) => { ScrollTrigger.create({ trigger: c, containerAnimation: i ? tw : undefined, start: i ? "left 75%" : "top 70%", onEnter: () => runCon(c) });
+      if (i) gsap.fromTo(c, { rotateY: -14, scale: 0.92, opacity: 0.4 }, { rotateY: 0, scale: 1, opacity: 1, ease: "none", transformPerspective: 1500, scrollTrigger: { trigger: c, containerAnimation: tw, start: "left 100%", end: "left 45%", scrub: true } }); });
+  },
+  "(max-width: 980px)": () => { $$(".card").forEach((c) => { gsap.from(c, { y: 60, opacity: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: c, start: "top 88%" } }); ScrollTrigger.create({ trigger: c, start: "top 65%", once: true, onEnter: () => runCon(c) }); }); },
+});
+
+// ---- journey: the loss curve draws as you scroll; checkpoints light up ----
+(() => {
+  const path = $("#lossp"), len = path.getTotalLength(), eps = $$(".ep"), g = $("#cks");
+  path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
+  const pts = eps.map((_, i) => path.getPointAtLength((len * (i + 0.5)) / eps.length));
+  pts.forEach((p) => { const c = document.createElementNS("http://www.w3.org/2000/svg", "circle"); c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", 6); c.setAttribute("class", "ck"); g.appendChild(c); });
+  const cks = $$(".ck");
+  ScrollTrigger.create({ trigger: ".eps", start: "top 65%", end: "bottom 60%", scrub: true, onUpdate: (s) => {
+    path.style.strokeDashoffset = len * (1 - s.progress); const k = Math.min(eps.length, Math.floor(s.progress * eps.length + 0.35));
+    eps.forEach((e, i) => e.classList.toggle("on", i < Math.max(1, k))); cks.forEach((c, i) => c.classList.toggle("on", i < Math.max(1, k))); $("#ckn").textContent = Math.max(1, k); } });
+})();
+
+// ---- toolkit: a packet travels the pipeline ----
+if (!reduce) gsap.to("#pipe .pk", { y: () => $("#pipe").offsetHeight - 40, duration: 2.6, ease: "power1.inOut", repeat: -1, yoyo: true });
+
+// ---- contact: a command types itself; copy email ----
+(() => { const T = $("#tty"), s = "deploy tarun-jain --to your-team --env production"; let done = 0;
+  ScrollTrigger.create({ trigger: T, start: "top 90%", onEnter: async () => { if (done++) return; for (let i = 1; i <= s.length; i++) { T.textContent = s.slice(0, i); await sleep(reduce ? 0 : 32); } } });
+  $("#copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText("tarunjain.developer@gmail.com"); $("#copy").textContent = "copied ✓"; } catch (e) { $("#copy").textContent = "select & copy"; } setTimeout(() => ($("#copy").textContent = "copy"), 1800); });
+})();
+
+// ---- nav + status bar ----
+const SECS = [["hero", "hero"], ["manifesto", "the gap"], ["impact", "results"], ["work", "builds"], ["journey", "journey"], ["toolkit", "stack"], ["contact", "next step"]];
+SECS.forEach(([id, name], i) => ScrollTrigger.create({ trigger: "#" + id, start: "top 50%", end: "bottom 50%", onToggle: (s) => { if (!s.isActive) return;
+  $("#ssec").textContent = String(i).padStart(2, "0") + " · " + name; $$(".nav .links a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + id)); } }));
+ScrollTrigger.create({ start: 0, end: "max", onUpdate: (s) => { $("#bar").style.transform = `scaleX(${s.progress})`; $("#smet").style.width = s.progress * 100 + "%"; } });
+(() => { let f = 0, t0 = performance.now(); const loop = (t) => { f++; if (t - t0 > 1000) { $("#sfps").textContent = f; f = 0; t0 = t; } requestAnimationFrame(loop); }; requestAnimationFrame(loop); })();
+(() => { const L = $("#hl"), S = $("#hs"); if (reduce) return; let st = 18204, l = 0.0412; setInterval(() => { st += 7 + ((Math.random() * 9) | 0); l = Math.max(0.0101, l * (0.996 + Math.random() * 0.006) - 0.00002); L.textContent = l.toFixed(4); S.textContent = st.toLocaleString("en-US"); }, 420); })();
+
+// ---- command palette ----
+(() => {
+  const P = $("#pal"), I = $("#palIn"), U = $("#palL");
+  const CMDS = [["go", "Results · eval report", () => goTo("#impact")], ["go", "Builds · six model cards", () => goTo("#work")], ["go", "Journey · training log", () => goTo("#journey")], ["go", "Stack · requirements", () => goTo("#toolkit")], ["go", "Contact", () => goTo("#contact")],
+    ["ask", "Ask: What have you built?", () => { goTo("#hero"); ask("What have you built?"); }], ["ask", "Ask: Healthcare AI work?", () => { goTo("#hero"); ask("Healthcare AI work?"); }], ["ask", "Ask: Business results?", () => { goTo("#hero"); ask("Business results?"); }],
+    ["file", "Download résumé (PDF)", () => { const a = document.createElement("a"); a.href = "Tarun_Jain_Resume.pdf"; a.download = ""; a.click(); }], ["open", "60-second version", () => (location.href = "brief.html")],
+    ["open", "GitHub ↗", () => window.open("https://github.com/tarun-jaiin", "_blank", "noopener")], ["open", "LinkedIn ↗", () => window.open("https://www.linkedin.com/in/tarun-jain005", "_blank", "noopener")],
+    ["copy", "Copy email address", () => navigator.clipboard && navigator.clipboard.writeText("tarunjain.developer@gmail.com")]];
+  let list = CMDS, sel = 0;
+  const render = () => { U.innerHTML = list.map((c, i) => `<li class="${i === sel ? "sel" : ""}" data-i="${i}"><b>${c[0]}</b>${c[1]}</li>`).join(""); $$("li", U).forEach((li) => { li.onmouseenter = () => { sel = +li.dataset.i; render(); }; li.onclick = () => run(+li.dataset.i); }); };
+  const open = () => { P.classList.add("on"); I.value = ""; list = CMDS; sel = 0; render(); setTimeout(() => I.focus(), 10); lenis && lenis.stop(); };
+  const close = () => { P.classList.remove("on"); lenis && lenis.start(); };
+  const run = (i) => { const c = list[i]; close(); c && c[2](); };
+  I.addEventListener("input", () => { const q = I.value.toLowerCase(); list = CMDS.filter((c) => (c[0] + " " + c[1]).toLowerCase().includes(q)); if (!list.length && q) list = [["ask", `Ask: ${I.value}`, () => { goTo("#hero"); ask(I.value); }]]; sel = 0; render(); });
+  addEventListener("keydown", (e) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); P.classList.contains("on") ? close() : open(); return; }
+    if (!P.classList.contains("on")) return; if (e.key === "Escape") close(); else if (e.key === "ArrowDown") { sel = (sel + 1) % list.length; render(); e.preventDefault(); } else if (e.key === "ArrowUp") { sel = (sel - 1 + list.length) % list.length; render(); e.preventDefault(); } else if (e.key === "Enter") run(sel); });
+  $("#kopen").addEventListener("click", open); P.addEventListener("click", (e) => { if (e.target === P) close(); });
+})();
+
+// ---- cursor ----
+if (fine && !reduce) {
+  const c = $("#cur"), d = $("#cdot"), tg = $("#ctag"), qx = gsap.quickTo(c, "x", { duration: 0.35, ease: "power3" }), qy = gsap.quickTo(c, "y", { duration: 0.35, ease: "power3" });
+  addEventListener("pointermove", (e) => { qx(e.clientX); qy(e.clientY); d.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; tg.style.left = e.clientX + "px"; tg.style.top = e.clientY + "px"; });
+  const lab = { view: "scroll", pdf: "download", open: "open ↗", code: "view code", mail: "write" };
+  $$("a,button,#mf .w").forEach((el) => { el.addEventListener("mouseenter", () => { c.classList.add("big"); tg.textContent = lab[el.dataset.c] || (el.classList.contains("w") ? "attend" : ""); }); el.addEventListener("mouseleave", () => { c.classList.remove("big"); tg.textContent = ""; }); });
+}
+addEventListener("load", () => ScrollTrigger.refresh());
+document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+</script>
+
+<script type="module">
+/* ================= WebGL: neural-liquid shader + latent particle swarm ================= */
+import * as THREE from "three";
+const canvas = document.getElementById("gl");
+const mobile = matchMedia("(max-width: 980px)").matches, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: "high-performance" }); } catch (e) { canvas.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, mobile ? 1.5 : 1.75));
+renderer.setClearColor(0x000000, 0);
+// the background is soft, so it renders at a fraction of screen resolution on its own canvas and the browser scales it up
+const bgR = new THREE.WebGLRenderer({ canvas: document.getElementById("bgc"), antialias: false, powerPreference: "high-performance" });
+bgR.setPixelRatio(mobile ? 0.35 : 0.45);
+const bgScene = new THREE.Scene(), bgCam = new THREE.Camera();
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100); camera.position.set(0, 0, 9);
+
+// --- 1. background: domain-warped "neural liquid" in pearl tones; the cursor bends it like a lens ---
+const bgMat = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false,
+  uniforms: { uTime: { value: 0 }, uRes: { value: new THREE.Vector2(1, 1) }, uMouse: { value: new THREE.Vector2(0.5, 0.5) }, uScroll: { value: 0 }, uHot: { value: 0 } },
+  vertexShader: `varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`,
+  fragmentShader: `precision highp float;varying vec2 vUv;uniform float uTime,uScroll,uHot;uniform vec2 uRes,uMouse;
+    float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+    float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+    float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+    void main(){vec2 uv=vUv;float asp=uRes.x/uRes.y;vec2 p=(uv-.5)*vec2(asp,1.);vec2 m=(uMouse-.5)*vec2(asp,1.);
+      float d=length(p-m);vec2 dir=normalize(p-m+1e-5);p-=dir*.09*exp(-d*d*9.)*(1.+uHot);
+      float t=uTime*.045;vec2 q=vec2(fbm(p*1.6+t),fbm(p*1.6-t+3.1));vec2 r=vec2(fbm(p*1.4+q*1.9+vec2(1.7,9.2)+t*1.3),fbm(p*1.4+q*1.9+vec2(8.3,2.8)-t));
+      float f=fbm(p*1.3+r*1.6);
+      vec3 base=vec3(.953,.945,.925);
+      vec3 lil=vec3(.83,.80,1.),ice=vec3(.80,.93,1.),pea=vec3(1.,.88,.80),lime=vec3(.90,1.,.78);
+      float s=uScroll;vec3 c=mix(base,lil,smoothstep(.35,.85,f)*.75);
+      c=mix(c,ice,smoothstep(.4,.9,r.x)*.6);c=mix(c,pea,smoothstep(.55,.95,q.y)*(.45+.2*sin(s*6.2831)));
+      c=mix(c,lime,smoothstep(.7,1.,r.y)*.25);
+      float ring=exp(-pow((d-.16)*26.,2.));vec3 iri=.5+.5*cos(6.2831*(d*3.+vec3(0.,.33,.67)+uTime*.1));c+=ring*iri*.10;
+      c=mix(c,base,smoothstep(.55,1.25,length((uv-.5)*vec2(asp,1.)))*.55);
+      gl_FragColor=vec4(c,1.);}` });
+const bg = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), bgMat); bg.frustumCulled = false; bgScene.add(bg);
+
+// --- 2. latent particle swarm: forms an orb, then words and a loss surface as you scroll ---
+const N = mobile ? 3200 : 8000, rnd = new Float32Array(N);
+for (let i = 0; i < N; i++) rnd[i] = Math.random();
+document.getElementById("spart").textContent = N.toLocaleString("en-US");
+const fib = (i, n) => { const y = 1 - (i / (n - 1)) * 2, r = Math.sqrt(1 - y * y), th = i * 2.399963; return [Math.cos(th) * r, y, Math.sin(th) * r]; };
+const mk = (f) => { const a = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const p = f(i, rnd[i]); a[i * 3] = p[0]; a[i * 3 + 1] = p[1]; a[i * 3 + 2] = p[2]; } return a; };
+const SH = {}, W = {};
+SH.orb = mk((i, r) => { const [x, y, z] = fib(i, N), band = Math.sin(y * 9) * 0.06, R = 2.05 + band + (r - 0.5) * 0.08; const rr = 2.5 + (r - 0.9) * 4; return r > 0.9 ? [x * rr, y * 0.12, z * rr] : [x * R, y * R, z * R]; }); W.orb = 5.6;
+SH.cloud = mk(() => [(Math.random() - 0.5) * 14, (Math.random() - 0.5) * 8, (Math.random() - 0.5) * 6]); W.cloud = 14;
+SH.loss = mk(() => { const x = (Math.random() - 0.5) * 9, z = (Math.random() - 0.5) * 5; return [x, 0.12 * (x * x + z * z * 2) - 1.8 + 0.2 * Math.sin(x * 2.1) * Math.cos(z * 2.3), z]; }); W.loss = 9;
+function textShape(word, width) {
+  const cv = document.createElement("canvas"), Wc = 1400, Hc = 420; cv.width = Wc; cv.height = Hc; const ctx = cv.getContext("2d");
+  let fs = 340; ctx.font = `700 ${fs}px Geist, Inter, sans-serif`; while (ctx.measureText(word).width > Wc * 0.94 && fs > 60) { fs -= 10; ctx.font = `700 ${fs}px Geist, Inter, sans-serif`; }
+  ctx.fillStyle = "#000"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(word, Wc / 2, Hc / 2);
+  const d = ctx.getImageData(0, 0, Wc, Hc).data, pts = [];
+  for (let y = 0; y < Hc; y += 3) for (let x = 0; x < Wc; x += 3) if (d[(y * Wc + x) * 4 + 3] > 140) pts.push([(x / Wc - 0.5) * width, -(y / Hc - 0.5) * width * (Hc / Wc)]);
+  for (let i = pts.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [pts[i], pts[j]] = [pts[j], pts[i]]; }
+  return mk((i) => { const p = pts[i % pts.length] || [0, 0]; return [p[0] + (Math.random() - 0.5) * 0.03, p[1] + (Math.random() - 0.5) * 0.03, (Math.random() - 0.5) * 0.25]; });
+}
+const WORDS = { impact: "PROOF", work: "BUILD", toolkit: "DEPLOY", contact: "NEXT" };
+const buildWords = () => { for (const k in WORDS) { SH[k] = textShape(WORDS[k], 11); W[k] = 11; } };
+buildWords(); (document.fonts ? document.fonts.load("700 100px Geist") : Promise.resolve()).then(buildWords).catch(() => {});
+
+const geo = new THREE.BufferGeometry(), cur = SH.orb.slice();
+geo.setAttribute("position", new THREE.BufferAttribute(cur, 3)); geo.setAttribute("aR", new THREE.BufferAttribute(rnd, 1));
+const pMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false,
+  uniforms: { uTime: { value: 0 }, uPix: { value: renderer.getPixelRatio() }, uA: { value: 1 }, uSize: { value: mobile ? 30 : 34 } },
+  vertexShader: `attribute float aR;uniform float uTime,uPix,uSize;varying vec3 vC;varying float vA;
+    void main(){vec3 p=position;p+=.03*vec3(sin(uTime*1.2+aR*40.),cos(uTime+aR*27.),sin(uTime*.8+aR*13.));
+      vec4 mv=modelViewMatrix*vec4(p,1.);gl_Position=projectionMatrix*mv;gl_PointSize=uSize*uPix*(.35+aR*.8)/(-mv.z);
+      vec3 ink=vec3(.06,.05,.1),vio=vec3(.29,.18,1.),blu=vec3(0.,.59,1.),cor=vec3(1.,.35,.21);
+      vC=mix(ink,vio,smoothstep(.25,.75,aR));vC=mix(vC,blu,smoothstep(.78,.92,aR));if(aR>.985)vC=cor;vA=.55+.45*aR;}`,
+  fragmentShader: `uniform float uA;varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(vC,smoothstep(.5,.15,d)*vA*uA);}` });
+const field = new THREE.Group(); field.add(new THREE.Points(geo, pMat)); scene.add(field);
+
+// per section: shape, offset, scale, opacity
+const STAGE = [
+  { id: "hero", s: "orb", x: 2.75, y: 0.1, k: 0.82, a: 0.95 },
+  { id: "manifesto", s: "cloud", x: 0, y: 0, k: 1, a: 0.32 },
+  { id: "impact", s: "impact", x: 2.3, y: -0.2, k: 0.55, a: 0.3 },
+  { id: "work", s: "work", x: 0, y: -1.9, k: 0.9, a: 0.24 },
+  { id: "journey", s: "loss", x: 0, y: -0.6, k: 1, a: 0.3 },
+  { id: "toolkit", s: "toolkit", x: 0, y: -2.3, k: 0.75, a: 0.28 },
+  { id: "contact", s: "contact", x: 0, y: 0.3, k: 1.05, a: 0.2 },
+];
+// phones: words would be tiny smudges, so those sections use soft ambient dust instead
+if (mobile) STAGE.forEach((st) => { if (st.s !== "orb" && st.s !== "cloud") { st.s = "cloud"; st.a = 0.18; st.k = 1; } });
+let tops = [];
+const measure = () => { tops = STAGE.map((st) => document.getElementById(st.id).getBoundingClientRect().top + scrollY); };
+const visW = () => 2 * Math.tan((camera.fov * Math.PI) / 360) * camera.position.z * camera.aspect;
+const resize = () => { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); bgR.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); bgMat.uniforms.uRes.value.set(w, h); measure(); };
+addEventListener("resize", resize); resize();
+if (window.ScrollTrigger) ScrollTrigger.addEventListener("refresh", measure);
+setTimeout(measure, 1500);
+
+const ss = (x) => x * x * (3 - 2 * x), lerp = (a, b, t) => a + (b - a) * t;
+const state = { x: 2.75, y: 0.1, k: 0.82, a: 0.95 }, mouse = { x: 0.5, y: 0.5, tx: 0.5, ty: 0.5, hot: 0 };
+let lastMove = 0;
+addEventListener("pointermove", (e) => { mouse.tx = e.clientX / innerWidth; mouse.ty = 1 - e.clientY / innerHeight; lastMove = performance.now(); });
+function stageAt() { const y = scrollY, vh = innerHeight; let i = 0, f = 1;
+  for (let k = 1; k < STAGE.length; k++) { const s0 = tops[k] - vh * 0.8, e0 = tops[k] - vh * 0.15; if (y >= s0) { i = k; f = ss(Math.min(1, (y - s0) / (e0 - s0))); } }
+  return { A: STAGE[Math.max(0, i - 1)], B: STAGE[i], f: i === 0 ? 1 : f }; }
+const ray = new THREE.Raycaster(), plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), hit = new THREE.Vector3(), ml = new THREE.Vector3(), ndc = new THREE.Vector2();
+const clock = new THREE.Clock(); let visible = true;
+document.addEventListener("visibilitychange", () => (visible = !document.hidden));
+function frame() {
+  requestAnimationFrame(frame); if (!visible) return;
+  const t = reduce ? 3 : clock.getElapsedTime(), { A, B, f } = stageAt();
+  for (const key of ["x", "y", "k", "a"]) state[key] = lerp(state[key], lerp(A[key], B[key], f), reduce ? 1 : 0.06);
+  mouse.x = lerp(mouse.x, mouse.tx, 0.08); mouse.y = lerp(mouse.y, mouse.ty, 0.08);
+  mouse.hot = lerp(mouse.hot, performance.now() - lastMove < 140 ? 1 : 0, 0.05);
+  bgMat.uniforms.uTime.value = t; bgMat.uniforms.uMouse.value.set(mouse.x, mouse.y); bgMat.uniforms.uHot.value = mouse.hot;
+  const maxS = Math.max(1, document.documentElement.scrollHeight - innerHeight); bgMat.uniforms.uScroll.value = scrollY / maxS;
+
+  // fit each shape to the screen width (phones get a smaller swarm)
+  const fit = (s) => Math.min(1, (visW() * 0.92) / (W[s] || 10));
+  const kA = A.k * fit(A.s), kB = B.k * fit(B.s), kk = lerp(kA, kB, f);
+  const sx = mobile ? 0 : state.x * Math.min(1, innerWidth / 1500), sy = mobile && (A.s === "orb" || B.s === "orb") ? lerp(A.s === "orb" ? 1.45 : state.y, B.s === "orb" ? 1.45 : state.y, f) : state.y;
+  field.position.set(sx, sy, 0); field.scale.setScalar(kk);
+  const orbW = (A.s === "orb" ? 1 - f : 0) + (B.s === "orb" ? f : 0);
+  field.rotation.y = orbW * t * 0.12 + (mouse.x - 0.5) * 0.3; field.rotation.x = (0.5 - mouse.y) * 0.2;
+  pMat.uniforms.uTime.value = t; pMat.uniforms.uA.value = state.a;
+
+  // morph toward the target shape, and push particles away from the cursor
+  ndc.set(mouse.x * 2 - 1, mouse.y * 2 - 1); ray.setFromCamera(ndc, camera); ray.ray.intersectPlane(plane, hit); ml.copy(hit); field.worldToLocal(ml);
+  const sa = SH[A.s], sb = SH[B.s], m = reduce ? 1 : 0.07, R = 1.1 / Math.max(0.3, kk), R2 = R * R, push = 0.22 * mouse.hot + 0.06;
+  for (let i = 0; i < N; i++) { const j = i * 3; cur[j] += (sa[j] + (sb[j] - sa[j]) * f - cur[j]) * m; cur[j + 1] += (sa[j + 1] + (sb[j + 1] - sa[j + 1]) * f - cur[j + 1]) * m; cur[j + 2] += (sa[j + 2] + (sb[j + 2] - sa[j + 2]) * f - cur[j + 2]) * m;
+    if (!reduce) { const dx = cur[j] - ml.x, dy = cur[j + 1] - ml.y, dd = dx * dx + dy * dy; if (dd < R2 && dd > 1e-6) { const s = ((R - Math.sqrt(dd)) / R) * push; cur[j] += dx * s; cur[j + 1] += dy * s; } } }
+  geo.attributes.position.needsUpdate = true;
+  bgR.render(bgScene, bgCam);
+  renderer.render(scene, camera);
+}
+frame();
+</script>
+</body>
+</html>
